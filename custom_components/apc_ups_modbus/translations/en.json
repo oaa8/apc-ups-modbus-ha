@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "APC Smart-UPS Modbus/TCP",
+        "description": "Connect directly to your APC Smart-UPS over local Modbus/TCP (SmartConnect Ethernet port 502).",
+        "data": {
+          "host": "UPS IP Address",
+          "name": "Device Name",
+          "port": "Modbus TCP Port",
+          "unit_id": "Modbus Unit / Slave ID",
+          "scan_interval": "Poll Interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to Modbus/TCP on the UPS. Ensure Modbus TCP is enabled on the UPS LCD, Master IP allows Home Assistant, and no other Modbus client is holding port 502."
+    },
+    "abort": {
+      "already_configured": "This APC UPS is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "APC Smart-UPS Modbus Options",
+        "data": {
+          "scan_interval": "Poll Interval (seconds)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "domain": "apc_ups_modbus",
+  "name": "APC Smart-UPS Modbus",
+  "codeowners": ["@oaa8"],
+  "config_flow": true,
+  "documentation": "https://github.com/oaa8/apc-ups-modbus-ha",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/oaa8/apc-ups-modbus-ha/issues",
+  "requirements": [],
+  "version": "1.1.0"
+}
